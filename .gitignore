@@ -1,0 +1,80 @@
+# Retinal Vessel Segmentation — .gitignore
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+.pytest_cache/
+*.pyc
+
+# ─── Virtual Environments ─────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+ENV/
+.env/
+conda-env/
+
+# ─── Environment Variables ────────────────────────────────────────────────────
+.env
+.env.local
+*.env
+
+# ─── Model Weights (large binary files — push separately to HF Hub) ──────────
+saved_models/*.pth
+saved_models/*.pt
+saved_models/*.ckpt
+# Keep the directory structure
+!saved_models/.gitkeep
+!saved_models/best_model.pth
+
+# ─── Dataset (do not commit raw data) ────────────────────────────────────────
+data/train/images/
+data/train/masks/
+data/val/images/
+data/val/masks/
+data/test/images/
+data/test/masks/
+# Keep the directory structure
+!data/**/.gitkeep
+
+# ─── Outputs (generated during training) ─────────────────────────────────────
+outputs/predictions/
+outputs/plots/
+outputs/logs/
+!outputs/**/.gitkeep
+
+# ─── MLflow ───────────────────────────────────────────────────────────────────
+mlruns/
+mlartifacts/
+
+# ─── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── IDE & OS ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# ─── Gradio Cache ─────────────────────────────────────────────────────────────
+gradio_cached_examples/
+flagged/
+
+# ─── Misc ─────────────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
